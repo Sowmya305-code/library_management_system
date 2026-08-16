@@ -1,0 +1,42 @@
+[
+  {
+    "issue_id": "B001_M001_1723843200",
+    "book_id": "B001",
+    "member_id": "M001",
+    "issue_date": "2026-08-16T10:00:00",
+    "due_date": "2026-08-30T10:00:00",
+    "return_date": null
+  },
+  {
+    "issue_id": "B002_M003_1723756800",
+    "book_id": "B002",
+    "member_id": "M003",
+    "issue_date": "2026-08-15T14:30:00",
+    "due_date": "2026-08-29T14:30:00",
+    "return_date": null
+  },
+  {
+    "issue_id": "B003_M003_1723670400",
+    "book_id": "B003",
+    "member_id": "M003",
+    "issue_date": "2026-08-14T09:15:00",
+    "due_date": "2026-08-28T09:15:00",
+    "return_date": null
+  },
+  {
+    "issue_id": "B004_M005_1723584000",
+    "book_id": "B004",
+    "member_id": "M005",
+    "issue_date": "2026-08-13T13:45:00",
+    "due_date": "2026-08-27T13:45:00",
+    "return_date": "2026-08-16T11:30:00"
+  },
+  {
+    "issue_id": "B005_M002_1723497600",
+    "book_id": "B005",
+    "member_id": "M002",
+    "issue_date": "2026-08-12T15:20:00",
+    "due_date": "2026-08-26T15:20:00",
+    "return_date": "2026-08-15T10:00:00"
+  }
+]

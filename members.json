@@ -1,0 +1,37 @@
+{
+  "M001": {
+    "name": "John Smith",
+    "email": "john.smith@email.com",
+    "phone": "+1-555-0101",
+    "registration_date": "2026-08-15T10:30:00",
+    "books_issued": 1
+  },
+  "M002": {
+    "name": "Sarah Johnson",
+    "email": "sarah.johnson@email.com",
+    "phone": "+1-555-0102",
+    "registration_date": "2026-08-14T14:15:00",
+    "books_issued": 0
+  },
+  "M003": {
+    "name": "Michael Brown",
+    "email": "michael.brown@email.com",
+    "phone": "+1-555-0103",
+    "registration_date": "2026-08-13T09:45:00",
+    "books_issued": 2
+  },
+  "M004": {
+    "name": "Emily Davis",
+    "email": "emily.davis@email.com",
+    "phone": "+1-555-0104",
+    "registration_date": "2026-08-12T11:20:00",
+    "books_issued": 0
+  },
+  "M005": {
+    "name": "David Wilson",
+    "email": "david.wilson@email.com",
+    "phone": "+1-555-0105",
+    "registration_date": "2026-08-11T16:00:00",
+    "books_issued": 1
+  }
+}
